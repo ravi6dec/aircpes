@@ -64,8 +64,8 @@ var CMT_URL = "https://cmt3.research.microsoft.com/AIRCPES2027/Submission/Index"
   var cd = $('#countdown');
   if (cd) {
     var steps = [
-      { t: new Date('2027-01-10T23:59:00+05:30'), l: 'Paper submission closes in' },
-      { t: new Date('2027-03-08T09:00:00+05:30'), l: 'Conference begins in' }
+      { t: new Date('2027-01-31T23:59:00+05:30'), l: 'Paper submission closes in' },
+      { t: new Date('2027-04-07T09:00:00+05:30'), l: 'Conference begins in' }
     ];
     var pad = function (n) { return n < 10 ? '0' + n : '' + n; };
     var tick = function () {
@@ -86,11 +86,10 @@ var CMT_URL = "https://cmt3.research.microsoft.com/AIRCPES2027/Submission/Index"
   $$('[data-ics]').forEach(function (b) {
     b.addEventListener('click', function () {
       var ev = [
-        ['20270110', '20270111', 'AIRCPES 2027: Paper submission deadline'],
-        ['20270201', '20270202', 'AIRCPES 2027: Notification of acceptance'],
-        ['20270215', '20270216', 'AIRCPES 2027: Camera-ready paper submission'],
-        ['20270225', '20270226', 'AIRCPES 2027: Author registration deadline'],
-        ['20270308', '20270310', 'AIRCPES 2027 Conference (hybrid) — MAIT Delhi & BCU UK']
+        ['20270131', '20270201', 'AIRCPES 2027: Paper submission deadline'],
+        ['20270228', '20270301', 'AIRCPES 2027: Notification of acceptance'],
+        ['20270405', '20270406', 'AIRCPES 2027: Author registration deadline'],
+        ['20270407', '20270409', 'AIRCPES 2027 Conference (hybrid) — MAIT Delhi & BCU UK']
       ];
       var stamp = new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
       var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//AIRCPES 2027//EN', 'CALSCALE:GREGORIAN'];
